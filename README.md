@@ -1,5 +1,5 @@
 #  About Me:
-<br>**Nuh Hasif Iftihar**   Software Engineering Student at **SMK Telkom Lampung**<br><br>I'm interested in technology, robotics, IoT, and electronics. I enjoy learning new things, exploring how hardware and software work together, and developing practical projects to gain knowledge and experience.<br><br>- **Interests:** Robotics, IoT, and Embedded Systems<br>- **Exploring:** PCB Design, Electronics, and Automation<br>- **Building:** Smart Devices and Hardware Projects<br>- **Technologies:** ESP32, Arduino, Sensors, and Microcontrollers<br>- **Tools:** PlatformIO, EasyEDA, VS Code, and Git<br>
+<br>**Nuh Hasif Iftihar** - Software Engineering Student at **SMK Telkom Lampung**<br><br>I'm interested in technology, robotics, IoT, and electronics. I enjoy learning new things, exploring how hardware and software work together, and developing practical projects to gain knowledge and experience.<br><br>- **Interests:** Robotics, IoT, and Embedded Systems<br>- **Exploring:** PCB Design, Electronics, and Automation<br>- **Building:** Smart Devices and Hardware Projects<br>- **Technologies:** ESP32, Arduino, Sensors, and Microcontrollers<br>- **Tools:** PlatformIO, EasyEDA, VS Code, and Git<br>
 
 
 # 💻 Tech Stack:
